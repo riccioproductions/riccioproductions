@@ -65,13 +65,13 @@ Portfolio di fotografia e videomaking, ospitato su GitHub Pages.
 **Framework**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,vue,vite,bootstrap,hugo" alt="Spring Boot, Vue, Vite, Bootstrap, Hugo">
+  <img src="https://skillicons.dev/icons?i=spring,vue,bootstrap,hugo" alt="Spring Boot, Vue, Bootstrap, Hugo">
 </p>
 
 **Strumenti**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,docker,linux,latex" alt="Git, Docker, Linux, LaTeX">
+  <img src="https://skillicons.dev/icons?i=git,docker,linux,vite,latex" alt="Git, Docker, Linux, Vite, LaTeX">
 </p>
 
 <br>
