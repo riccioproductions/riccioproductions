@@ -1,16 +1,42 @@
-## Hi there 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/riccioproductions/riccioproductions.github.io/main/static/images/logo.png">
+    <img src="logo-chiaro.png" width="320" alt="Riccio Productions">
+  </picture>
+</p>
 
-<!--
-**riccioproductions/riccioproductions** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Ciao, sono Vincenzo 👋</h1>
+<p align="center">Studente di Informatica</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Progetti
+
+| | Progetto | Descrizione | Tecnologie |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/riccioproductions/gym-tracker/main/frontend/public/icon-512.png" width="48" alt="Gym Tracker"> | **[Gym Tracker](https://github.com/riccioproductions/gym-tracker)** | Web app (PWA) multiutente e self-hosted per tracciare gli allenamenti: schede, timer di recupero con notifiche, storico con grafici, suggerimenti sul carico e backup JSON. | Rust · Vue 3 · Vite · MySQL · Docker |
+| <img src="https://raw.githubusercontent.com/riccioproductions/riccioproductions.github.io/main/static/favicon.png" width="48" alt="Riccio Productions"> | **[Riccio Productions](https://riccioproductions.github.io)** | Sito portfolio di fotografia e videomaking, ottimizzato per SEO e accessibilità. | Hugo · HTML · CSS · GitHub Pages |
+
+### 🛠️ Tecnologie
+
+**Linguaggi**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,java,rust,js,mysql,html,css" alt="C, Java, Rust, JavaScript, SQL, HTML, CSS">
+</p>
+
+**Framework**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,vue,vite,bootstrap,hugo" alt="Spring Boot, Vue, Vite, Bootstrap, Hugo">
+</p>
+
+**Strumenti**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,docker,linux,latex" alt="Git, Docker, Linux, LaTeX">
+</p>
+
+### 📫 Contatti
+
+[![Sito](https://img.shields.io/badge/Sito-riccioproductions.github.io-111?style=flat)](https://riccioproductions.github.io)
