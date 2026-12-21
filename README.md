@@ -34,6 +34,28 @@ Diario di allenamento self-hosted, installabile sul telefono come PWA.
 
 <br>
 
+### [PC Remote Control](https://github.com/riccioproductions/pc-remote-control)
+
+<a href="https://github.com/riccioproductions/pc-remote-control">
+  <img src="pc-remote-control.png" width="100%" alt="PC Remote Control">
+</a>
+
+Telecomando self-hosted per PC Windows, da usare dallo smartphone come PWA.
+
+- Accensione con Wake-on-LAN, spegnimento, riavvio e sospensione
+- Funziona anche fuori casa tramite Tailscale, senza aprire porte sul router
+- Stato reale di ogni PC e accesso a RustDesk con un tocco
+- Abbinamento di PC e smartphone con QR e codice di 6 cifre
+- Richieste firmate HMAC e chiave dedicata per ogni dispositivo
+- Installer per Windows e centralina in un unico container Docker
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
+
+<br>
+
 ### [Riccio Productions](https://riccioproductions.it)
 
 <a href="https://riccioproductions.it">
@@ -59,7 +81,7 @@ Portfolio di fotografia e videomaking, ospitato su GitHub Pages.
 **Linguaggi**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,java,rust,js,mysql,html,css" alt="C, Java, Rust, JavaScript, SQL, HTML, CSS">
+  <img src="https://skillicons.dev/icons?i=c,java,rust,go,js,mysql,html,css" alt="C, Java, Rust, Go, JavaScript, SQL, HTML, CSS">
 </p>
 
 **Framework**
